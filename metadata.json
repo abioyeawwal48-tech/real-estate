@@ -1,0 +1,6 @@
+{
+  "name": "Wilowin Textiles & Clothing Enterprises",
+  "description": "Premium fashion, authentic African fabrics, bespoke tailoring, and contemporary ready-to-wear garments by Wilowin Textiles and Clothing Enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
